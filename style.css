@@ -1,0 +1,214 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat";
+    transition: all 0.5s ease;
+}
+
+.box{
+    width: 100%;
+    height: 130vh;
+    overflow: hidden;
+    background-color: #000;
+}
+
+button{
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.04);
+}
+
+nav{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    background-color: #ffffff1f;
+    border-bottom: 1px solid #ffffff38;
+}
+
+nav, .left, .right{
+    display: flex;
+    align-items: center;
+}
+
+.left{
+    gap: 20px;
+    color: #fff;
+}
+
+.left span{
+    color: #1fa358;
+}
+
+.left a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.right ul{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.right ul li{
+    list-style: none;
+}
+
+.right ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.right ul li a:hover{
+    color: #1fa358;
+    text-decoration: underline;
+    text-underline-offset: 17px;
+}
+
+.section1{
+    width: 100%;
+    height: 130vh;
+    display: flex;
+}
+
+.section1 .left1{
+    width: 25%;
+    height: 130vh;
+    border-right: 1px solid #ffffff38;
+}
+
+
+.section1 .top img{
+    width: 30px;
+    height: 30px;
+    margin-right: 20px;
+}
+
+.top{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 9vh;
+    padding-left: 17px;
+    border-bottom: 1px solid #ffffff38;
+}
+
+.center img{
+    width: 150%;
+    margin-right: 60px;
+    padding-top: 30px;
+    height: 343px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.center h1{
+    color: #fff;
+    margin-top: 10px;
+}
+
+.bg{
+    margin-top: 40px;
+}
+
+.button-div button{
+    width: 100px;
+    height: 30px;
+    background-color: #ffffff31;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+.email-box {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.email{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.email1{
+    margin-left: 11px;
+}
+
+.email img{
+    width: 84px;
+    height: 84px;
+}
+
+.yozuvv {
+    color: #fff;
+    position: relative;
+    top: 10px;
+    right: 40px;
+}
+
+.yozuvv p:nth-child(1) {
+    font-weight: 600;
+}
+
+.yozuvv p:nth-child(2) {
+    color: #FFFFFFB2;
+}
+
+.section1 .right1{
+    width: 85%;
+    height: 133vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url(images/Mask\ group.svg);
+}
+
+.section1 .right1 h1{
+    width: 673px;
+    font-size: 50px;
+    color: #fff;
+    line-height: 70px;
+}
+
+.section1 .right1 span {
+    color: #1fa358;
+}
+
+.section1 .right1 p{
+    width: 693px;
+    color: #fff;
+    font-size: 20px;
+    text-align: center;
+    line-height: 30px;
+    margin-top: 20px;
+}
+
+.section1 .right1 button {
+    width: 170px;
+    height: 50px;
+    background-color: #1fa358;
+    border-radius: 9px;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 20px;
+}

@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat";
+    transition: all 0.5s ease;
+}
+
+.box4{
+    width: 100%;
+    height: 140vh;
+    background-color: #000;
+}
+
+nav{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    background-color: #ffffff1f;
+    border-bottom: 1px solid #ffffff38;
+}
+
+nav, .left15, .right15{
+    display: flex;
+    align-items: center;
+}
+
+.left15{
+    gap: 20px;
+    color: #fff;
+}
+
+.left15 span{
+    color: #1fa358;
+}
+
+.left15 a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.right15 ul{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.right15 ul li{
+    list-style: none;
+}
+
+.right15 ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.right15 ul li a:hover{
+    color: #1fa358;
+    text-decoration: underline;
+    text-underline-offset: 17px;
+}
+
+.section2{
+    width: 100%;
+    height: 110vh;
+    display: flex;
+}
+
+.section2 .left11{
+    width: 25%;
+    height: 120vh;
+    border-right: 1px solid #ffffff38;
+}
+
+.section2 .top1 img{
+    width: 30px;
+    height: 30px;
+    margin-right: 20px;
+}
+
+.top1{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 9vh;
+    padding-left: 17px;
+    border-bottom: 1px solid #ffffff38;
+}
+
+.center2 img{
+    width: 150%;
+    margin-right: 60px;
+    padding-top: 30px;
+    height: 343px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.center2 h1{
+    color: #fff;
+    margin-top: 10px;
+}
+
+.bg1{
+    margin-top: 40px;
+}
+
+.button-div1 button{
+    width: 100px;
+    height: 30px;
+    background-color: #ffffff31;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    margin-right: 10px;
+    margin-top: 10px;
+}
+
+button{
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.04);
+}
+
+.section2 .right1{
+    width: 100%;
+    height: 133vh;
+    flex-direction: column;
+    background-image: url(images/Mask\ group.svg);
+    padding-left: 20px;
+    padding-top: 32px;
+}
+
+.yozuvv1 h1, .pastii h1{
+    color: #fff;
+}
+
+.email-box {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.email{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.email1{
+    margin-left: 14px;
+}
+
+.email img{
+    width: 84px;
+    height: 84px;
+}
+
+.yozuvv{
+    color: #fff;
+    position: relative;
+    top: 10px;
+    right: 40px;
+}
+
+.tellar .ppw{
+    color: #fff;
+}
+
+.tellar img{
+    cursor: pointer;
+}
+
+.tellar img:hover{
+    transform: scale(1.04);
+}
+
+.chiziq {
+    width: 112px;
+    height: 8px;
+    background-color: #1fa358;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+.tel{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 20px;
+    margin-top: 25px;
+}
+
+.tellar{
+    width: 291px;
+    height: 190px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #1f1e1e;
+    padding-top: 30px;
+    border: 1px solid #3f3f3f;
+    border-radius: 12px;
+}
+
+.tellar p{
+    margin: 10px 0;
+    font-weight: 600;
+    color: #fff;
+}
+
+.tellar .ppw{
+    color: #FFFFFFB2;
+    font-weight: 400;
+}
+
+.pastii h1{
+    margin-top: 70px;
+}
+
+.input-box{
+    width: 98%;
+    height: 420px;
+    border-radius: 12px;
+    border: 1px solid #3f3f3f;
+    margin-top: 40px;
+    background-color: #1f1e1e;
+}
+
+.tepaa {
+    display: flex;
+    flex-direction: column;
+}
+
+.tepaa label, .fg p, .quyi label{
+    color: #fff;
+    font-size: 18px;
+}
+
+.tepaa input{
+    width: 420px;
+    height: 44px;
+    background-color: transparent;
+    border: 1px solid #3f3f3f;
+    border-radius: 8px;
+    outline: none;
+    margin-top: 10px;
+    padding: 20px;
+    color: #FFFFFF80;
+    font-size: 18px;
+}
+
+.yon{
+    width: 432px;
+    height: 44px;
+    border: 1px solid #3f3f3f;
+    border-radius: 8px;
+}
+
+.tepa{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    margin-top: 20px;
+}
+
+.yon input{
+    width: 320px;
+    height: 42px;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    border-right: 1px solid #3f3f3f;
+    padding: 20px;
+    color: #FFFFFF80;
+    font-size: 18px;
+}
+
+.yon select{
+    width: 100px;
+    height: 42px;
+    background-color: transparent;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+
+.fg p{
+    margin-bottom: 10px;
+}
+
+.quyi{
+    margin-top: 20px;
+}
+
+textarea {
+    width: 96%;
+    margin-left: 20px;
+    height: 192px;
+    background-color: transparent;
+    border: 1px solid #3f3f3f;
+    border-radius: 8px;
+    margin-top: 10px;
+    outline: none;
+    padding: 10px;
+    color: #FFFFFF80;
+    font-size: 16Fpx;
+}
+
+.quyi label{
+    margin-left: 20px;
+}
+
+.quyi button{
+    width: 160px;
+    height: 40px;
+    background-color: #1fa358;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 18px;
+    border: none;
+    margin-left: 20px;
+    margin-top: 20px;
+} 
